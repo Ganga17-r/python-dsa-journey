@@ -29,6 +29,7 @@
 -- q021 first_digit_position: return position inside the loop when found, return -1 after the loop when not found
 - [x] Strings (basics): reverse, palindrome, count_vowels, count_digits, first_digit_position
 - q022 linear_search: check items one by one, return position inside the loop when found, return -1 after the loop. position goes up after each check.
+- q023 binary_search: low and high markers, mid = (low + high) // 2, throw away half each round, return -1 after the loop. Works only on sorted lists.
 ## Learned
 - return delivers a value, the condition decides True or False
 - test the tricky cases (equal numbers, empty list)
