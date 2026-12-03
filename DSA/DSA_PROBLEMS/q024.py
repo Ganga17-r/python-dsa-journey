@@ -7,11 +7,8 @@ has_negative([]) → False (tricky: an empty list)'''
 def has_negative(nums):
     for n in nums:
         if n < 0:
-            return True
-    return False
-
-
-# Test cases
+            return True  # early answer, inside the loop
+    return False             # nothing found, after the loop
 print(has_negative([3, -1, 5]))  # True
 print(has_negative([2, 4, 6]))   # False
 print(has_negative([0, 5]))      # False
