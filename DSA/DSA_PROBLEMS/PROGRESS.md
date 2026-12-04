@@ -31,6 +31,8 @@
 - q022 linear_search: check items one by one, return position inside the loop when found, return -1 after the loop. position goes up after each check.
 - q023 binary_search: low and high markers, mid = (low + high) // 2, throw away half each round, return -1 after the loop. Works only on sorted lists.
 - q024 has_negative: no variable needed. return True inside the loop when found, return False after the loop.
+- q025 last_position: keep updating position when found, return after the loop. Start from -1 for not found.
+- [x] Searching (linear and binary)
 ## Learned
 - return delivers a value, the condition decides True or False
 - test the tricky cases (equal numbers, empty list)
