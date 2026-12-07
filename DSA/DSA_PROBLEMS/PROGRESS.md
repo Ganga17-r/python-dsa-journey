@@ -35,6 +35,10 @@
 - [x] Searching (linear and binary)
 -q026 bubble_sort:inner loop comapres neighbours and swaps,outer loop repeats the pass len(nums)-1 times.each pass puts the biggets item at the end
 - q027 bubble_sort_desc: same as bubble_sort, only the check changes from > to <. Equal neighbours are not swapped.
+- q028 count_swaps: count grows only inside the if, after a swap happens.
+- q028 count_swaps: count grows only inside the if, after a swap happens.
+- A counter counts the thing that happens at its line (inside the if counts swaps, inside the loop counts checks).
+- [x] Sorting (bubble sort)
 ## Learned
 - return delivers a value, the condition decides True or False
 - test the tricky cases (equal numbers, empty list)
@@ -46,7 +50,7 @@
 ## DSA Topic Tracker
 - [x] Arrays
 - [x] Strings (basics): reverse, palindrome, count_vowels, count_digits, first_digit_position
-- [ ] Sorting
+- [x] Sorting
 - [ ] Hashing (counting)
 - [ ] Stack and Queue
 - [ ] Linked list
