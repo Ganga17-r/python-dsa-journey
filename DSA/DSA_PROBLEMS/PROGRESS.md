@@ -34,6 +34,7 @@
 - q025 last_position: keep updating position when found, return after the loop. Start from -1 for not found.
 - [x] Searching (linear and binary)
 -q026 bubble_sort:inner loop comapres neighbours and swaps,outer loop repeats the pass len(nums)-1 times.each pass puts the biggets item at the end
+- q027 bubble_sort_desc: same as bubble_sort, only the check changes from > to <. Equal neighbours are not swapped.
 ## Learned
 - return delivers a value, the condition decides True or False
 - test the tricky cases (equal numbers, empty list)
